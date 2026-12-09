@@ -22,4 +22,12 @@
         android:contentDescription="Tambah note"
         app:srcCompat="@drawable/baseline_add_24" />
 
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cari judul atau deskripsi..."
+        android:inputType="text"
+        android:maxLines="1" />
+
 </LinearLayout>
